@@ -1,0 +1,7 @@
+dataset/data
+.venv
+ml_env
+v0-wheat-disease-dashboard
+models
+backend
+requirements.txt
