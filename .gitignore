@@ -1,7 +1,38 @@
-dataset/data
-.venv
-ml_env
-v0-wheat-disease-dashboard
-models
-backend
-requirements.txt
+# Python virtual environments
+venv/
+.venv/
+env/
+ml_env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Node.js dependencies
+node_modules/
+
+# Next.js generated files
+.next/
+out/
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# Dataset and archives
+/dataset/
+*.zip
+*.7z
+
+# Generated training outputs
+/outputs/
+
+# Ignore large model files exceeding GitHub's 100 MB limit
+/backend/models/mobilenetv2_wheat.h5
+/backend/models/vgg19_wheat.h5
+
+# Ignore duplicate frontend dashboard
+/frontend/v0-wheat-disease-dashboard/
+
+# Keep project source, notebooks, requirements, backend, and other models
