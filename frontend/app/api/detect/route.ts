@@ -16,8 +16,9 @@ export async function POST(req: Request) {
 
     const { env } = getCloudflareContext();
     const flaskUrl =
-      (env as { FLASK_API_URL?: string }).FLASK_API_URL ||
-      process.env.FLASK_API_URL;
+  (env as { FLASK_API_URL?: string }).FLASK_API_URL ||
+  process.env.FLASK_API_URL ||
+  "https://wheat-leaf-disease.onrender.com";
 
     if (!flaskUrl) {
       throw new Error("FLASK_API_URL is missing from Cloudflare runtime variables");
